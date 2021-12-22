@@ -1,4 +1,4 @@
-## polymathProcess_v2: Winter Solstice Reflection and Intentions  
+### polymathProcess_v2: Winter Solstice Reflection and Intentions  
 #beat5essay: [Breaking Habits by The Shadowboxers](https://open.spotify.com/track/2rzRHLCnRvtgzqoY2z4NGu?si=5715936650a3468f)
 ***
 Essay Goals:
@@ -6,7 +6,12 @@ Essay Goals:
 * Reflect on the goals from the previous year
 * Define goals for the next year
 ***
+#### Explore the Winter Solstice from a new perspective
 For hu3agency, the Winter Solstice marks the end of our year. It's when we reflect on the goals from the previous year and define a path forward for whatever wacky shit life has for us next. We'll be flowing through it either way.
+
+#### Reflect on the intentions from last year
+
+#### Define intentions for next year
 
 Winter Solstice by Royal Saskatchewan Museum
 
