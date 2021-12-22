@@ -77,11 +77,17 @@ In 2021, we dug deep into how our stories will be structured so any writer or il
 
 ### Define intentions for next year
 Here, we're simply going to list our intentions with a very brief description rather than going into details. We'll expand on each of these throughout the year:
-* Improve the clarity of our onboarding documentation to grow a stronger community
+* Improve the clarity of our GitHub documentation to attract a stronger community
 * Use the polymathProcess to generate 3 new LongPlays (LPs) per moon cycle
-* Support the community 
+* Launch a Digital Card Game for polymathProcess's version of EP0_LessonPlan  
+  
+This year is focused on clarity and execution. We'll work in cycles with the moon (inspired by Joely). Two weeks per cycle will be focused on making our documentation more clear, and the other two weeks will be focused on testing our improvements with more people in the community. As we work through these binary cycles, we'll be working closer and closer to releasing our digital card game. If we release the card game, it'll mean we hit all of the prerequisite targets for EP0_LessonPlan.  
+  
+We'll be sharing weekly updates on our progress towards these goals and we'll be hosting community calls on each New Moon to update our progress towards these intentions throughout the year.
 
-
+Thanks for making it this far haha
+trainfarb (Jacques), contributor @ hu3. 
+  
 ***
 💿 epicPlaylist: EP0_LessonPlan
 * [Content Strategy](https://github.com/orgs/hu3agency/projects/2)
