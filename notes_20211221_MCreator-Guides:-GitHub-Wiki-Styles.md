@@ -1,4 +1,3 @@
-# Notes on MCreator Guides: GitHub Wiki Styles
 Link: https://www.youtube.com/watch?v=JLmAB4jq0Ic
 
 * Click on repository of organization page
