@@ -1,4 +1,4 @@
-#polymathProcess_v2: Winter Solstice Reflection and Intentions
+#polymathProcess_v2: Winter Solstice Reflection and Intentions  
 #beat5essay: [Breaking Habits by The Shadowboxers](https://open.spotify.com/track/2rzRHLCnRvtgzqoY2z4NGu?si=5715936650a3468f)
 ***
 Essay Goals:
