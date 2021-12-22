@@ -8,7 +8,7 @@ Link: https://www.youtube.com/watch?v=JLmAB4jq0Ic
 * Click Create the first page
 * Click save to start trying other features
 
-### Create a custom sidebar
+**Create a custom sidebar**
 * Create a new page, give it a title (test page...or whatever)
 * Click the question mark above main text box to see all the syntax of markdown that's used to create wikis
 * Add some text and save the page
