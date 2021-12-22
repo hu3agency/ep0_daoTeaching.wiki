@@ -1,6 +1,12 @@
 #polymathProcess_v2: Winter Solstice Reflection and Intentions
-
-
+#beat5essay: [Breaking Habits by The Shadowboxers](https://open.spotify.com/track/2rzRHLCnRvtgzqoY2z4NGu?si=5715936650a3468f)
+***
+Essay Goals:
+* Explore the Winter Solstice from a new perspective
+* Reflect on the goals from the previous year
+* Define goals for the next year
+***
+For hu3agency, the Winter Solstice marks the end of our year. It's when we reflect on the goals from the previous year and define a path forward for whatever wacky shit life has for us next. We'll be flowing through it either way.
 
 Winter Solstice by Royal Saskatchewan Museum
 
@@ -59,6 +65,11 @@ Focus on the small family and those around us
 Family, elders, prayer, love, life, and celebrating
 
 "We are all related. What I do affects you and what you do effects me, so we have to be mindful of each other and our footprint we leave on this earth."
+***
+💿 epicPlaylist: EP0_LessonPlan
+* [Content Strategy](https://github.com/orgs/hu3agency/projects/2)
+* [Spotify Playlist](https://open.spotify.com/playlist/25WElf3Mx7mSjNDWYOkmsv?si=a021e22d1b6c440c)
+🎶 gr5myConnection: [Free Spirit](https://open.spotify.com/track/22S7k2RvP9QMePKeVpiFGZ?si=4fa1a62d0f384c65) by Spiritual Tony 
 ***
 Notes From:
 * [notes_20211221_Winter Solstice](https://github.com/hu3agency/LP0_polymathProcess/wiki/notes_20211221_Winter-Solstice)
