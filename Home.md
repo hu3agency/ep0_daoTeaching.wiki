@@ -2,7 +2,7 @@
 > No thought...no concept can destabilize you except if you believe in it, because you are there before any concept came. Concepts came subsequently. You are not a concept..
 > -- Mooji
 
-## This is a game about ego and how it evolves  
+## This is a game about ego  
 When did you first realize you were...you? We know it was uneventful, bc you can't even remember it, but you becoming aware of the fact that you're human is one of the most meaningful events that will ever happen in the universe. You're personal "Big Bang." By stringing together your thoughts and experiences into memories, you developed an ego that turned you into the unique human being that you are. It's cool you exist. Thanks for being here.
 
 > If the spark of human awareness is a big deal, then understanding how The Planet allowed all of this to happen might be fun to look into.
