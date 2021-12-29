@@ -1,3 +1,5 @@
+# huStory: A Game About Earth's Ego
+
 Welcome to the LP0_polymathProcess universe (LP)
 Table outlining the huniverse (BAO) name, Universe (LP/DAO) name, Institution focus (ego), and Language (#beat), and other keys stuff like soil and tree type and stuff can all go here.
 
