@@ -24,4 +24,4 @@ If history is Earth's ego, **huStory: We're All Right** is The Planet's open sou
 
 > "It really is high time that, in many ways, the institution of the fool was reintroduced" - Alan Watts
 
-## What is huStory?
+## Next: [What is huStory?](https://github.com/hu3agency/LP0_polymathProcess/wiki/What-is-huStory%3F)
