@@ -1,4 +1,4 @@
-# huStory: We're All Right
+_**huStory: We're All Right** is a game about ego and how it evolves._
 > No thought...no concept can destabilize you except if you believe in it, because you are there before any concept came. Concepts came subsequently. You are not a concept..
 > -- Mooji
 
@@ -24,3 +24,5 @@ What happens when freedom of thought is lost? Society takes another step towards
 If history is Earth's ego, **huStory: We're All Right** is The Planet's open source game where we all get to define our decentralized higher self. We'll be using huStory to reprogram our collective subconscious mind (centralized institutions), so it gets easier and easier for people to create the lives they want.
 
 > "It really is high time that, in many ways, the institution of the fool was reintroduced" - Alan Watts
+
+## What is huStory?
