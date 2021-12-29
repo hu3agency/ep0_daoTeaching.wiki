@@ -18,6 +18,7 @@ Until now, we've given centralized institutions permission to write our collecti
 
 > Institutions are the Earth's subconscious.
 
+## This is a game about mythology  
 What happens when freedom of thought is lost? Society takes another step towards sameness and we lose the intellectual diversity that made our existence as beautiful as it is today. That's not something we worry about too much, because we know we all have full control over our reality.
 
 If history is Earth's ego, **huStory: We're All Right** is The Planet's open source game where we all get to define our decentralized higher self. We'll be using huStory to reprogram our collective subconscious mind (centralized institutions), so it gets easier and easier for people to create the lives they want.
