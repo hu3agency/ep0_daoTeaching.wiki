@@ -24,18 +24,3 @@ What happens when freedom of thought is lost? Society takes another step towards
 If history is Earth's ego, **huStory: We're All Right** is The Planet's open source game where we all get to define our decentralized higher self. We'll be using huStory to reprogram our collective subconscious mind (centralized institutions), so it gets easier and easier for people to create the lives they want.
 
 > "It really is high time that, in many ways, the institution of the fool was reintroduced" - Alan Watts
-
-------------- Edit below -------------
-Welcome to the LP0_polymathProcess universe (LP)
-Table outlining the huniverse (BAO) name, Universe (LP/DAO) name, Institution focus (ego), and Language (#beat), and other keys stuff like soil and tree type and stuff can all go here.
-
-This is the foundational LP/DAO in the huStory: We're All Right BAO. We're focused on using tools created by the Web 1.0, 2.0, and 3.0 communities so every person has influence over what we think is most important: Web 0.0.
-
-hu3 is focused on Web0 tech (.git specifically) so we can fundamentally change the way we use the internet and society as effective tools that every person has direct access to and influence over. 
-
-Table of contents that direct people to key pages
-Wiki
-Epic Playlists
-Tutorials
-Notes
-Etc.
