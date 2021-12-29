@@ -1,4 +1,3 @@
-_**huStory: We're All Right** is a game about ego and how it evolves._
 > No thought...no concept can destabilize you except if you believe in it, because you are there before any concept came. Concepts came subsequently. You are not a concept..
 > -- Mooji
 
