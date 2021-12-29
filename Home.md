@@ -7,7 +7,7 @@ When did you first realize you were...you? We know it was uneventful, bc you can
 
 > If the spark of human awareness is a big deal, then understanding how The Planet allowed all of this to happen might be fun to look into.
 
-When we first realize we were The Planet/humanity? Was it when the first human gave us a name? When single celled organisms started? Maybe when all the atoms that make you and everything you love were still part of a single molten ball floating around our sun? Similar to how you became yourself seemingly out of nowhere, at some point in time, where we live shifted from being a random spec of dust in space to being The Planet/Earth/Gaia/home/etc we all know and love. Each human uses ego to engineer an avatar/identity...the Earth uses history for the same thing.
+When did we first realize we were The Planet/humanity? Was it when the first human gave us a name? When single celled organisms started? Maybe when all the atoms that make you and everything you love were still part of a single molten ball floating around our sun? Similar to how you became yourself seemingly out of nowhere, at some point in time, where we live shifted from being a random spec of dust in space to being The Planet/Earth/Gaia/home/etc we all know and love. Each human uses ego to engineer an avatar/identity...the Earth uses history for the same thing.
 
 > History is Earth's ego.
 
